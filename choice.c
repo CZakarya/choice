@@ -212,28 +212,18 @@ int main(int argc, char * argv[]) {
 		int input = key_input();
 
 		switch (input) {
-			case 1:
-				fprintf(pile1, "%s%c", line, '\n');
-				break;
-			case 2:
-				fprintf(pile2, "%s%c", line, '\n');
-				break;
+			case 1: fprintf(pile1, "%s%c", line, '\n'); break;
+			case 2: fprintf(pile2, "%s%c", line, '\n'); break;
 
-			default:
-				break;
+			default: break;
 		}
 		
 		if (arguments.flush) {
 			switch (input) {
-				case 1:
-					fflush(pile1);
-					break;
-				case 2:
-					fflush(pile2);
-					break;
+				case 1: fflush(pile1); break;
+				case 2: fflush(pile2); break;
 
-				default:
-					break;
+				default: break;
 			}
 		}
 	}
